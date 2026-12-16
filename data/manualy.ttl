@@ -1,0 +1,28 @@
+@prefix v: <https://example.org/ontologia-vaprio#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+v:PDF_GeekVape_Aegis_Boost a owl:NamedIndividual, v:Elektronicke_cigarety ;
+ v:nazov_produktu "GeekVape Aegis Boost" ; v:vykon_w 40 ; v:vykon_min_w 5 ; v:kapacita_baterie_mah 1500 ;
+ v:poznamka "Objem v návode nie je jednotný: tabuľka 3,7 ml, text 3,8 ml; jednoznačná hodnota sa neukladá." ;
+ v:zdroj_parametrov "GeekVape_Aegis_Boost.pdf, strana 1; https://elcigarety.sk/wp-content/uploads/2020/01/GeekVape-Aegis-Boost-1500mAh-N%C3%A1vod-.pdf" .
+v:PDF_Vaporesso_XROS_5_Mini a owl:NamedIndividual, v:Elektronicke_cigarety ;
+ v:nazov_produktu "Vaporesso XROS 5 Mini" ; v:kapacita_baterie_mah 1500 ; v:objem_ml 3 ;
+ v:technicke_detaily "Automatický výkon podľa odporu cartridge; číselné maximum v tomto návode nie je doložené. USB-C 5 V/2 A; cartridge v balení 0,8 ohmu." ;
+ v:zdroj_parametrov "Vaporesso_XROS_5_Mini.pdf, strana 1; https://www.ejuice.cz/data/files/N%C3%A1vod-Vaporesso-XROS-5-Mini-Pod-Kit.pdf" .
+v:EXT_Vaporesso_XROS_5 v:technicke_detaily "Návod uvádza režimy PWR/NOR/ECO; rozsah 15–30 W sa vzťahuje na cartridge 0,4 ohmu. USB-C 5 V/3 A; cartridge v balení 0,6 a 0,8 ohmu, 3 ml." ;
+ v:doplnkovy_zdroj "Vaporesso_XROS_5.pdf, strana 1; https://www.ejuice.cz/data/files/N%C3%A1vod-Vaporesso-XROS-5-Pod-Kit.pdf" .
+v:PDF_Artery_AK47 a owl:NamedIndividual, v:Elektronicke_cigarety ;
+ v:nazov_produktu "Artery Cold Steel AK47" ; v:vykon_w 50 ; v:vykon_min_w 5 ;
+ v:kapacita_baterie_mah 1500 ; v:objem_ml 4.3 ;
+ v:zdroj_parametrov "Artery_AK47.pdf, strana 5; https://img.novacig.cz/files/N%C3%A1vod%20pro%20Artery%20Cold%20Steel%20AK47.pdf" ;
+ v:poznamka "Technická vzorka z návodu distribútora NOVACIG; aktuálna ponuka Vapria sa tým nepotvrdzuje." .
+v:PDF_Vmate_i2 a owl:NamedIndividual, v:Elektronicke_cigarety ;
+ v:nazov_produktu "VOOPOO Vmate i2" ; v:vykon_w 30 ; v:vykon_min_w 5 ;
+ v:kapacita_baterie_mah 1500 ; v:objem_ml 3 ;
+ v:technicke_detaily "Výkon sa automaticky prispôsobuje odporu cartridge; používateľ ho priamo nereguluje." ;
+ v:zdroj_parametrov "VOOPOO_Vmate_i2.pdf, strana 4; https://img.novacig.cz/files/N%C3%A1vod%20pro%20VooPoo%20Vmate%20i2%20Pod.pdf" ;
+ v:poznamka "Technická vzorka z návodu distribútora NOVACIG; aktuálna ponuka Vapria sa tým nepotvrdzuje." .
+v:PDF_Doric_E a owl:NamedIndividual, v:Elektronicke_cigarety ;
+ v:nazov_produktu "VOOPOO Doric E" ; v:vykon_w 25 ; v:vykon_min_w 8 ;
+ v:kapacita_baterie_mah 1500 ; v:objem_ml 3 ;
+ v:zdroj_parametrov "VOOPOO_Doric_E.pdf, strana 4; https://img.novacig.cz/files/N%C3%A1vod%20pro%20VooPoo%20Doric%20E%20Pod.pdf" ;
+ v:poznamka "Technická vzorka z návodu distribútora NOVACIG; aktuálna ponuka Vapria sa tým nepotvrdzuje." .

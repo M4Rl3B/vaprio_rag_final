@@ -1,0 +1,229 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix v: <https://example.org/ontologia-vaprio#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+v:EXT_DotMod_dotPod_Max a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "DotMod dotPod Max" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 2000 ;
+    v:nazov_produktu "DotMod dotPod Max" ;
+    v:vykon_w 60.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/produkt-dotmod-dotpod-max-sada.html" .
+
+v:EXT_OXVA_NeXLIM a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "OXVA NeXLIM" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1500 ;
+    v:nazov_produktu "OXVA NeXLIM" ;
+    v:vykon_w 40.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-velke-porovnanie-oxva-vape-xlim-pro-go-a-nexlim-aky-vybrat" .
+
+v:EXT_OXVA_NeXLIM_2 a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "OXVA NeXLIM 2" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 2000 ;
+    v:nazov_produktu "OXVA NeXLIM 2" ;
+    v:vykon_w 40.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-velke-porovnanie-oxva-vape-xlim-pro-go-a-nexlim-aky-vybrat" .
+
+v:EXT_OXVA_NeXLIM_2_Mini a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "OXVA NeXLIM 2 Mini" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1500 ;
+    v:nazov_produktu "OXVA NeXLIM 2 Mini" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-velke-porovnanie-oxva-vape-xlim-pro-go-a-nexlim-aky-vybrat" .
+
+v:EXT_OXVA_SlimStick_X a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "OXVA SlimStick X" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1400 ;
+    v:nazov_produktu "OXVA SlimStick X" ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-velke-porovnanie-oxva-vape-xlim-pro-go-a-nexlim-aky-vybrat" .
+
+v:EXT_OXVA_Xlim_3_Ultra a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "OXVA Xlim 3 Ultra" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1500 ;
+    v:nazov_produktu "OXVA Xlim 3 Ultra" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-velke-porovnanie-oxva-vape-xlim-pro-go-a-nexlim-aky-vybrat" .
+
+v:EXT_OXVA_Xlim_GO a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "OXVA Xlim GO" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1000 ;
+    v:nazov_produktu "OXVA Xlim GO" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-velke-porovnanie-oxva-vape-xlim-pro-go-a-nexlim-aky-vybrat" .
+
+v:EXT_OXVA_Xlim_GO_2 a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "OXVA Xlim GO 2" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1500 ;
+    v:nazov_produktu "OXVA Xlim GO 2" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-velke-porovnanie-oxva-vape-xlim-pro-go-a-nexlim-aky-vybrat" .
+
+v:EXT_OXVA_Xlim_GO_Lite a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "OXVA Xlim GO Lite" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1000 ;
+    v:nazov_produktu "OXVA Xlim GO Lite" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-velke-porovnanie-oxva-vape-xlim-pro-go-a-nexlim-aky-vybrat" .
+
+v:EXT_OXVA_Xlim_Pro_2 a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "OXVA Xlim Pro 2" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1300 ;
+    v:nazov_produktu "OXVA Xlim Pro 2" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-velke-porovnanie-oxva-vape-xlim-pro-go-a-nexlim-aky-vybrat" .
+
+v:EXT_OXVA_Xlim_Pro_3 a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "OXVA Xlim Pro 3" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1500 ;
+    v:nazov_produktu "OXVA Xlim Pro 3" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-velke-porovnanie-oxva-vape-xlim-pro-go-a-nexlim-aky-vybrat" .
+
+v:EXT_SMOK_Beva a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "SMOK Beva" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1000 ;
+    v:nazov_produktu "SMOK Beva" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/produkt-smok-beva-pod-sada.html" .
+
+v:EXT_SMOK_IPX_80 a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "SMOK IPX 80" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 3000 ;
+    v:nazov_produktu "SMOK IPX 80" ;
+    v:vykon_w 80.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-e-cigarety-s-dlhou-vydrzou-7-modelov-ktore-nemusite-stale-nabijat" .
+
+v:EXT_SMOK_Novo_ECO a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "SMOK Novo ECO" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1000 ;
+    v:nazov_produktu "SMOK Novo ECO" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/produkt-smok-novo-eco-pod-sada.html" .
+
+v:EXT_SMOK_Novo_SE a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "SMOK Novo SE" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1000 ;
+    v:nazov_produktu "SMOK Novo SE" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/produkt-smok-novo-se-pod-sada.html?variant=24185" .
+
+v:EXT_Uwell_Caliburn_G3_Pro a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "Uwell Caliburn G3 Pro" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1000 ;
+    v:nazov_produktu "Uwell Caliburn G3 Pro" ;
+    v:vykon_w 35.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/produkt-uwell-caliburn-g3-pro-pod-system-sada.html" .
+
+v:EXT_VOOPOO_Argus_G2 a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "VOOPOO Argus G2" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1000 ;
+    v:nazov_produktu "VOOPOO Argus G2" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/produkt-voopoo-argus-g2-pod-sada.html?variant=21954" .
+
+v:EXT_VOOPOO_Drag_S3 a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "VOOPOO Drag S3" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 3000 ;
+    v:nazov_produktu "VOOPOO Drag S3" ;
+    v:vykon_w 60.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-e-cigarety-s-dlhou-vydrzou-7-modelov-ktore-nemusite-stale-nabijat" .
+
+v:EXT_VOOPOO_Vinci_E80 a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "VOOPOO Vinci E80" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 3000 ;
+    v:nazov_produktu "VOOPOO Vinci E80" ;
+    v:vykon_w 80.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-e-cigarety-s-dlhou-vydrzou-7-modelov-ktore-nemusite-stale-nabijat" .
+
+v:EXT_VOOPOO_Vinci_S a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "VOOPOO Vinci S" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 2000 ;
+    v:nazov_produktu "VOOPOO Vinci S" ;
+    v:vykon_w 40.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-e-cigarety-s-dlhou-vydrzou-7-modelov-ktore-nemusite-stale-nabijat" .
+
+v:EXT_VapeGear_Glide_DNA a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "VapeGear Glide DNA" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1300 ;
+    v:nazov_produktu "VapeGear Glide DNA" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-velke-porovnanie-oxva-vape-xlim-pro-go-a-nexlim-aky-vybrat" .
+
+v:EXT_VapeGear_Zyra a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "VapeGear Zyra" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 2000 ;
+    v:nazov_produktu "VapeGear Zyra" ;
+    v:vykon_w 15.5 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-e-cigarety-s-dlhou-vydrzou-7-modelov-ktore-nemusite-stale-nabijat" .
+
+v:EXT_Vaporesso_LUXE_X3 a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "Vaporesso LUXE X3" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 2600 ;
+    v:nazov_produktu "Vaporesso LUXE X3" ;
+    v:vykon_w 45.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanek-e-cigarety-s-dlhou-vydrzou-7-modelov-ktore-nemusite-stale-nabijat" .
+
+v:EXT_Vaporesso_XROS_5 a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "Vaporesso XROS 5" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1500 ;
+    v:nazov_produktu "Vaporesso XROS 5" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanok-vaporesso-xros-5-vs-xros-6-ake-su-rozdiely" .
+
+v:EXT_Vaporesso_XROS_6 a owl:NamedIndividual,
+        v:Elektronicke_cigarety ;
+    rdfs:label "Vaporesso XROS 6" ;
+    v:datum_overenia "2026-12-01" ;
+    v:kapacita_baterie_mah 1800 ;
+    v:nazov_produktu "Vaporesso XROS 6" ;
+    v:vykon_w 30.0 ;
+    v:zdroj_parametrov "https://www.vaprio.sk/clanok-vaporesso-xros-5-vs-xros-6-ake-su-rozdiely" .
+

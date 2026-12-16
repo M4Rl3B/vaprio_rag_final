@@ -1,0 +1,2531 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://example.org/ontologia-vaprio#"
+     xml:base="https://example.org/ontologia-vaprio"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:vaprio="https://example.org/ontologia-vaprio#"
+     xmlns:dcterms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://example.org/ontologia-vaprio">
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-10-12</dcterms:modified>
+        <dcterms:source rdf:resource="https://www.vaprio.sk/"/>
+        <rdfs:comment xml:lang="sk">Opravené pre OWLAPI a Protégé 5.6.x: dátové existenčné a univerzálne obmedzenia používajú priamo štandardné typy XSD; odstránené chybné anonymné dátové rozsahy. Logickú konzistentnosť skontrolujte reasonerom HermiT v Protégé.</rdfs:comment>
+        <rdfs:comment xml:lang="sk">Rozšírená školská OWL ontológia produktov podľa kategórií Vaprio.sk. 45 názvov tried produktového stromu zostalo zachovaných; rozšírené boli objektové a dátové vlastnosti, existenciálne/univerzálne/hodnotové obmedzenia, logické ekvivalencie, disjunktnosti a konkrétne väzby. Marketingové kategórie môžu byť prekrývajúce. Nikotín v mg/ml je vlastnosťou náplne, nie elektronickej cigarety. Hodnoty z neznámych parametrov produktov nevymýšľame; OWL existenčné obmedzenia popisujú všeobecnú požiadavku aj vtedy, keď konkrétny katalógový záznam nemá vyplnenú hodnotu. Nie je oficiálnou ontológiou Vapria.</rdfs:comment>
+        <rdfs:label xml:lang="sk">Ontológia produktov Vaprio.sk – elektronické cigarety</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/elektronicke-cigarety/produkty"/>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/prislusenstvo-k-cigaretam/nahradne-pody/produkty"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/source -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/source"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#je_kompatibilny_s -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#je_kompatibilny_s">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:label xml:lang="sk">je kompatibilný s</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#je_prislusenstvom_pre -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#je_prislusenstvom_pre">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:label xml:lang="sk">je príslušenstvom pre</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#ma_kompatibilnu_zhaviacu_hlavu -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#ma_kompatibilnu_zhaviacu_hlavu">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Zhaviace_hlavy"/>
+        <rdfs:label xml:lang="sk">má kompatibilnú žhaviacu hlavu</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#ma_kompatibilny_mod -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#ma_kompatibilny_mod">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Mody"/>
+        <rdfs:label xml:lang="sk">má kompatibilný mód</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#ma_kompatibilny_pod -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#ma_kompatibilny_pod">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Nahradne_pody"/>
+        <rdfs:label xml:lang="sk">má kompatibilný náhradný pod</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#ma_kompatibilny_predplneny_pod -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#ma_kompatibilny_predplneny_pod">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Predplnene_pody"/>
+        <rdfs:label xml:lang="sk">má kompatibilný predplnený pod</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#ma_kompatibilny_tank -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#ma_kompatibilny_tank">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Tanky"/>
+        <rdfs:label xml:lang="sk">má kompatibilný tank</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#meria_spiralku -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#meria_spiralku">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Ohmmetre"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+        <rdfs:label xml:lang="sk">meria odpor špirálky</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#moze_naplnit -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#moze_naplnit">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:label xml:lang="sk">môže sa použiť na naplnenie</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#nabija_clanok -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#nabija_clanok">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Nabijacky"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Clanky"/>
+        <rdfs:label xml:lang="sk">nabíja článok</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#nabija_zariadenie -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#nabija_zariadenie">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Baterie_a_nabijanie"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:label xml:lang="sk">umožňuje nabíjať zariadenie</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#napaja_zariadenie -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#napaja_zariadenie">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Clanky"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Mody"/>
+        <rdfs:label xml:lang="sk">napája mód</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#obsahuje_mod -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#obsahuje_mod">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Mody"/>
+        <rdfs:label xml:lang="sk">sada obsahuje mód</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#obsahuje_napln -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#obsahuje_napln">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <rdfs:comment xml:lang="sk">Vzťah pre jednorazové cigarety a predplnené pody, kde sa náplň nachádza už vo výrobku.</rdfs:comment>
+        <rdfs:label xml:lang="sk">obsahuje náplň</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#obsahuje_tank -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#obsahuje_tank">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Tanky"/>
+        <rdfs:label xml:lang="sk">sada obsahuje tank</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#obsahuje_vymenitelny_pod -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#obsahuje_vymenitelny_pod">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Nahradne_pody"/>
+        <rdfs:label xml:lang="sk">zariadenie obsahuje vymeniteľný pod</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#pasuje_do_zariadenia -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#pasuje_do_zariadenia">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Prislusenstvo_k_cigaretam"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:label xml:lang="sk">pasuje do zariadenia</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#patri_do_kompletu -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#patri_do_kompletu">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:label xml:lang="sk">je súčasťou kompletu</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#pouziva_napln -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#pouziva_napln">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <rdfs:comment xml:lang="sk">Každá elektronická cigareta funguje s e-liquidom; jednorazová používa vopred obsiahnutý liquid.</rdfs:comment>
+        <rdfs:label xml:lang="sk">používa náplň</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#pouziva_sa_na_miesanie -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#pouziva_sa_na_miesanie">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Bazy_a_prichute"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <rdfs:label xml:lang="sk">používa sa na prípravu náplne</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#pouziva_sa_v -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#pouziva_sa_v">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Vaty"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#RDA"/>
+        <rdfs:label xml:lang="sk">používa sa v RDA</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#pouziva_spiralku -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#pouziva_spiralku">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+        <rdfs:label xml:lang="sk">používa špirálku</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#pouziva_vatu -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#pouziva_vatu">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Vaty"/>
+        <rdfs:label xml:lang="sk">používa vatu</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#sluzi_na_uchovavanie -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#sluzi_na_uchovavanie">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Flasticky"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <rdfs:label xml:lang="sk">slúži na uchovávanie</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#suvisi_s -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#suvisi_s">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:label xml:lang="sk">súvisí s</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#vyraba_spiralku -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#vyraba_spiralku">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Droty"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+        <rdfs:label xml:lang="sk">používa sa na výrobu špirálky</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#vyuziva_sa_pri_uprave -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/ontologia-vaprio#vyuziva_sa_pri_uprave">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:range rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:label xml:lang="sk">využíva sa pri prestavbe alebo údržbe</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#cena_eur -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#cena_eur">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="sk">Orientačný parameter, ktorý sa môže meniť.</rdfs:comment>
+        <rdfs:label xml:lang="sk">cena v EUR</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#forma_nikotinu -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#forma_nikotinu">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="sk">forma nikotínu v náplni</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#je_doplnitelna -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#je_doplnitelna">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="sk">možno dopĺňať liquid</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#je_koncentrat -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#je_koncentrat">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Bazy_a_prichute"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="sk">je koncentrát na miešanie</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#je_opakovane_pouzitelna -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#je_opakovane_pouzitelna">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="sk">opakované používanie</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#je_prazdna_flasa -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#je_prazdna_flasa">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Flasticky"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="sk">fľaštička je pred plnením prázdna</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#je_predplneny -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#je_predplneny">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="sk">výrobok sa dodáva s predplnenou náplňou</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#je_prestavitelny -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#je_prestavitelny">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="sk">možno prestavovať osadenie</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#kapacita_baterie_mah -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#kapacita_baterie_mah">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="sk">kapacita batérie (mAh)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#kapacita_clanku_mah -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#kapacita_clanku_mah">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Clanky"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment xml:lang="sk">Kapacita samostatného batériového článku v mAh.</rdfs:comment>
+        <rdfs:label xml:lang="sk">kapacita článku (mAh)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#kompatibilita_potvrdena -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#kompatibilita_potvrdena">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="sk">kompatibilita potvrdená zdrojom</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#koncentracia_nikotinu_mg_ml -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#koncentracia_nikotinu_mg_ml">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="sk">Koncentrácia nikotínu v mg/ml, iba pri náplniach. Nulová hodnota znamená beznikotínovú náplň.</rdfs:comment>
+        <rdfs:comment xml:lang="sk">Vlastnosť e-liquidu / náplne, nikdy nie typu elektronickej cigarety.</rdfs:comment>
+        <rdfs:label xml:lang="sk">koncentrácia nikotínu (mg/ml)</rdfs:label>
+        <rdfs:label xml:lang="sk">koncentrácia nikotínu v náplni (mg/ml)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#ma_nastavitelne_rezimy -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#ma_nastavitelne_rezimy">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="sk">má nastaviteľné režimy</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#nastavitelny_vykon -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#nastavitelny_vykon">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="sk">nastaviteľný výkon</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#nazov_produktu -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#nazov_produktu">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="sk">názov produktu</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#objem_naplne_ml -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#objem_naplne_ml">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="sk">Objem tekutej náplne v mililitroch.</rdfs:comment>
+        <rdfs:label xml:lang="sk">objem náplne (ml)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#objem_tanku_ml -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#objem_tanku_ml">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Tanky"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label xml:lang="sk">objem tanku (ml)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#odkaz_na_produkt -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#odkaz_na_produkt">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="sk">odkaz na produkt</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#odpor_podu_ohm -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#odpor_podu_ohm">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Nahradne_pody"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label xml:lang="sk">odpor integrovaného žhavenia v pode (Ω)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#odpor_zhaviacej_hlavy_ohm -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#odpor_zhaviacej_hlavy_ohm">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Zhaviace_hlavy"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="sk">Elektrický odpor žhaviacej hlavy v ohmoch.</rdfs:comment>
+        <rdfs:label xml:lang="sk">odpor žhaviacej hlavy (Ω)</rdfs:label>
+        <rdfs:label xml:lang="sk">odpor žhaviacej hlavy alebo špirálky (Ω)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#podiel_pg_percent -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#podiel_pg_percent">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Bazy"/>
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Naplne"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="sk">Percentuálny podiel je číselná hodnota liquidu alebo bázy; na zariadenie sa nevzťahuje. Očakávaný rozsah 0 až 100.</rdfs:comment>
+        <rdfs:label xml:lang="sk">podiel PG (%)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#podiel_vg_percent -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#podiel_vg_percent">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Bazy"/>
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Naplne"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="sk">Percentuálny podiel je číselná hodnota liquidu alebo bázy; na zariadenie sa nevzťahuje. Očakávaný rozsah 0 až 100.</rdfs:comment>
+        <rdfs:label xml:lang="sk">podiel VG (%)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#prichut_naplne -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#prichut_naplne">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="sk">príchuť náplne</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#typ_atomizera -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#typ_atomizera">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="sk">typ prestaviteľného atomizéra</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#vykon_w -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#vykon_w">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label xml:lang="sk">výkon (W)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#znacka -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/ontologia-vaprio#znacka">
+        <rdfs:domain rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="sk">značka</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Baterie_a_nabijanie -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Baterie_a_nabijanie">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#suvisi_s"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#suvisi_s"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Batérie a nabíjanie</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/baterie-a-nabijanie/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Bazy -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Bazy">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Bazy_a_prichute"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_sa_na_miesanie"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_sa_na_miesanie"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#podiel_pg_percent"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#podiel_vg_percent"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#podiel_pg_percent"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#podiel_vg_percent"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Bázy</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/bazy-a-prichute/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Bazy_a_prichute -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Bazy_a_prichute">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#suvisi_s"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#suvisi_s"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Bázy a príchute</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/bazy-a-prichute/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Bez_nikotinu -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Bez_nikotinu">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Naplne"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#koncentracia_nikotinu_mg_ml"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#koncentracia_nikotinu_mg_ml"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#koncentracia_nikotinu_mg_ml"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#koncentracia_nikotinu_mg_ml"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Bez nikotínu</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/naplne/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Clanky -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Clanky">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Baterie_a_nabijanie"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#kapacita_clanku_mah"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Baterie_a_nabijanie"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#napaja_zariadenie"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Mody"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#napaja_zariadenie"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Mody"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#kapacita_clanku_mah"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#kapacita_clanku_mah"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Články</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/baterie-a-nabijanie/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#DIY -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#DIY">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#vyuziva_sa_pri_uprave"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#vyuziva_sa_pri_uprave"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">DIY</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/diy/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Doplnky -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Doplnky">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#suvisi_s"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#suvisi_s"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Doplnky</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/doplnky/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Droty -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Droty">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#vyraba_spiralku"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#vyraba_spiralku"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Drôty</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/diy/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Elektronicke_cigarety -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Elektronicke_cigarety">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_napln"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_napln"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Elektronické cigarety</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/elektronicke-cigarety/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Flasticky -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Flasticky">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Bazy_a_prichute"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prazdna_flasa"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Bazy_a_prichute"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#sluzi_na_uchovavanie"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#sluzi_na_uchovavanie"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prazdna_flasa"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Fľaštičky</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/bazy-a-prichute/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Jednoduche_ovladanie -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Jednoduche_ovladanie">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_napln"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_napln"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_opakovane_pouzitelna"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="https://example.org/ontologia-vaprio#Jednorazove"/>
+        <rdfs:comment xml:lang="sk">Kategória Vapria podľa jednoduchosti ovládania; nevylučuje sa automaticky s ostatnými nastaviteľnými kategóriami.</rdfs:comment>
+        <rdfs:label xml:lang="sk">Jednoduché ovládanie</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/elektronicke-cigarety/jednoduche-ovladanie/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Jednorazove -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Jednorazove">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#obsahuje_napln"/>
+                        <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_doplnitelna"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</owl:hasValue>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_opakovane_pouzitelna"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#obsahuje_napln"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_napln"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#obsahuje_napln"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_napln"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_doplnitelna"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_opakovane_pouzitelna"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_predplneny"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="https://example.org/ontologia-vaprio#Nastavitelne_rezimy"/>
+        <owl:disjointWith rdf:resource="https://example.org/ontologia-vaprio#Zakladne"/>
+        <rdfs:comment xml:lang="sk">Jednorazové zariadenie obsahuje liquid z výroby a nie je štandardne doplniteľné.</rdfs:comment>
+        <rdfs:label xml:lang="sk">Jednorazové</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/elektronicke-cigarety/jednorazove/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Kruzky_a_snurky -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Kruzky_a_snurky">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Doplnky"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prislusenstvom_pre"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prislusenstvom_pre"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Krúžky a šnúrky</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/doplnky/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Merch -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Merch">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Doplnky"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#suvisi_s"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#suvisi_s"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Merch</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/doplnky/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Mody -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Mody">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Tanky_a_mody"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#ma_kompatibilny_tank"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Tanky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#ma_kompatibilny_tank"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Tanky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="https://example.org/ontologia-vaprio#Tanky"/>
+        <rdfs:label xml:lang="sk">Módy</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/tanky-a-mody/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Nabijacky -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Nabijacky">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Baterie_a_nabijanie"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#nabija_clanok"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Clanky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#nabija_zariadenie"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#nabija_clanok"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Clanky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#nabija_zariadenie"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Nabíjačky</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/baterie-a-nabijanie/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Nahradne_pody -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Nahradne_pody">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Prislusenstvo_k_cigaretam"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pasuje_do_zariadenia"/>
+                        <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_predplneny"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Prislusenstvo_k_cigaretam"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pasuje_do_zariadenia"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pasuje_do_zariadenia"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_predplneny"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Náhradné pody</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/prislusenstvo-k-cigaretam/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Nahradne_sklenene_tela -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Nahradne_sklenene_tela">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Prislusenstvo_k_cigaretam"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Tanky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Tanky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Náhradné sklenené telá</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/prislusenstvo-k-cigaretam/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Naplne -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Naplne">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#moze_naplnit"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#moze_naplnit"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#koncentracia_nikotinu_mg_ml"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#objem_naplne_ml"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#podiel_pg_percent"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#podiel_vg_percent"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#koncentracia_nikotinu_mg_ml"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#objem_naplne_ml"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#podiel_pg_percent"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#podiel_vg_percent"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="sk">Hlavná katalógová kategória e-liquidov. Koncentrácia nikotínu (mg/ml) sa definuje na náplni; nie na zariadení.</rdfs:comment>
+        <rdfs:label xml:lang="sk">Náplne</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/naplne/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Naradi -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Naradi">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#vyuziva_sa_pri_uprave"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#vyuziva_sa_pri_uprave"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Náradí</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/diy/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Nastavitelne_rezimy -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Nastavitelne_rezimy">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#ma_nastavitelne_rezimy"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_napln"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_napln"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_opakovane_pouzitelna"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#ma_nastavitelne_rezimy"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Nastaviteľné režimy</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/elektronicke-cigarety/nastavitelne-rezimy/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Naustky -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Naustky">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Doplnky"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Náustky</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/doplnky/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Nic_salt -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Nic_salt">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Naplne"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#forma_nikotinu"/>
+                        <owl:hasValue>nikotinova_sol</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#koncentracia_nikotinu_mg_ml"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#koncentracia_nikotinu_mg_ml"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#forma_nikotinu"/>
+                <owl:hasValue>nikotinova_sol</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Nic salt</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/naplne/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Nikotinove -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Nikotinove">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Naplne"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#forma_nikotinu"/>
+                        <owl:hasValue>standardny_nikotin</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#koncentracia_nikotinu_mg_ml"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#koncentracia_nikotinu_mg_ml"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#forma_nikotinu"/>
+                <owl:hasValue>standardny_nikotin</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Nikotínové</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/naplne/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Nikotinove_boostery -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Nikotinove_boostery">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Bazy_a_prichute"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_sa_na_miesanie"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_sa_na_miesanie"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Nikotínové boostery</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/bazy-a-prichute/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Ohmmetre -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Ohmmetre">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#meria_spiralku"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#meria_spiralku"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Ohmmetre</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/diy/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Ostatne -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Ostatne">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#vyuziva_sa_pri_uprave"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#vyuziva_sa_pri_uprave"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Ostatné</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/diy/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Podlozky_a_stojanceky -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Podlozky_a_stojanceky">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Doplnky"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prislusenstvom_pre"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prislusenstvom_pre"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Podložky a stojančeky</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/doplnky/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Powerbanky -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Powerbanky">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Baterie_a_nabijanie"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#nabija_zariadenie"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#nabija_zariadenie"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Powerbanky</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/baterie-a-nabijanie/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Predmotane_spiralky -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Predmotane_spiralky">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#RDA"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#RDA"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Predmotané špirálky</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/diy/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Predplnene_pody -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Predplnene_pody">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Prislusenstvo_k_cigaretam"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#obsahuje_napln"/>
+                        <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_predplneny"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Prislusenstvo_k_cigaretam"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#obsahuje_napln"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pasuje_do_zariadenia"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#obsahuje_napln"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pasuje_do_zariadenia"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_predplneny"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Predplnené pody</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/prislusenstvo-k-cigaretam/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Prichute -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Prichute">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Bazy_a_prichute"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_sa_na_miesanie"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_sa_na_miesanie"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_koncentrat"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Príchute</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/bazy-a-prichute/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Prislusenstvo_k_cigaretam -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Prislusenstvo_k_cigaretam">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prislusenstvom_pre"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prislusenstvom_pre"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Príslušenstvo k cigaretám</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/prislusenstvo-k-cigaretam/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Produkt_Vaprio -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Produkt_Vaprio">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#nazov_produktu"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#znacka"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#nazov_produktu"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#znacka"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="sk">Technický koreň obsahujúci všetkých osem hlavných produktových sekcií.</rdfs:comment>
+        <rdfs:label xml:lang="sk">Produkt Vaprio (koreň ontológie)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Puzdra -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Puzdra">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Doplnky"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prislusenstvom_pre"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prislusenstvom_pre"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Puzdrá</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/doplnky/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#RDA -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#RDA">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#DIY"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#typ_atomizera"/>
+                        <owl:hasValue>RDA</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Mody"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_spiralku"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_vatu"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Vaty"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Mody"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_spiralku"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_vatu"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Vaty"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prestavitelny"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#typ_atomizera"/>
+                <owl:hasValue>RDA</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="https://example.org/ontologia-vaprio#RTA"/>
+        <rdfs:label xml:lang="sk">RDA</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/diy/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#RTA -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#RTA">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#DIY"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#typ_atomizera"/>
+                        <owl:hasValue>RTA</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Mody"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_spiralku"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_vatu"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Vaty"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Mody"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_spiralku"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_vatu"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Vaty"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prestavitelny"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#typ_atomizera"/>
+                <owl:hasValue>RTA</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">RTA</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/diy/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Salt_boostery -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Salt_boostery">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Bazy_a_prichute"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_sa_na_miesanie"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_sa_na_miesanie"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Salt boostery</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/bazy-a-prichute/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Shake_and_Vape -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Shake_and_Vape">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Bazy_a_prichute"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_sa_na_miesanie"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_sa_na_miesanie"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_koncentrat"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Shake and Vape</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/bazy-a-prichute/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Tanky -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Tanky">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Tanky_a_mody"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#ma_kompatibilnu_zhaviacu_hlavu"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Zhaviace_hlavy"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#ma_kompatibilny_mod"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Mody"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#ma_kompatibilnu_zhaviacu_hlavu"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Zhaviace_hlavy"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#ma_kompatibilny_mod"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Mody"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Tanky</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/tanky-a-mody/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Tanky_a_mody -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Tanky_a_mody">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Tanky a módy</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/tanky-a-mody/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#USB_kable_a_adaptery -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#USB_kable_a_adaptery">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Baterie_a_nabijanie"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#nabija_zariadenie"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#nabija_zariadenie"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">USB káble a adaptéry</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/baterie-a-nabijanie/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Vaty -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Vaty">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#DIY"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_sa_v"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#RDA"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_sa_v"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#RDA"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Vaty</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/diy/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Zakladne -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Zakladne">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_napln"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#pouziva_napln"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_doplnitelna"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_opakovane_pouzitelna"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Základné</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/elektronicke-cigarety/zakladne/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Zhaviace_hlavy -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-vaprio#Zhaviace_hlavy">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Prislusenstvo_k_cigaretam"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#odpor_zhaviacej_hlavy_ohm"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-vaprio#Prislusenstvo_k_cigaretam"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prislusenstvom_pre"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_kompatibilny_s"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Produkt_Vaprio"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#je_prislusenstvom_pre"/>
+                <owl:allValuesFrom rdf:resource="https://example.org/ontologia-vaprio#Elektronicke_cigarety"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#odpor_zhaviacej_hlavy_ohm"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/ontologia-vaprio#odpor_zhaviacej_hlavy_ohm"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="sk">Žhaviace hlavy</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/prislusenstvo-k-cigaretam/produkty"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#AMPUP_AC_USB_2_1A -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#AMPUP_AC_USB_2_1A">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#USB_kable_a_adaptery"/>
+        <nazov_produktu>AMPUP AC-USB Adaptér 2.1A</nazov_produktu>
+        <znacka>AMPUP</znacka>
+        <rdfs:label xml:lang="sk">AMPUP AC-USB Adaptér 2.1A</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Coilology_Alien_V2 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Coilology_Alien_V2">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+        <nazov_produktu>Coilology predmotané špirálky Alien V2, Ni80, 10ks</nazov_produktu>
+        <znacka>Coilology</znacka>
+        <rdfs:label xml:lang="sk">Coilology predmotané špirálky Alien V2, Ni80, 10ks</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Dreamix_Lesna_zmes -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Dreamix_Lesna_zmes">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Nikotinove"/>
+        <forma_nikotinu>standardny_nikotin</forma_nikotinu>
+        <nazov_produktu>Dreamix - Lesná zmes (Berry Mix)</nazov_produktu>
+        <znacka>Dreamix</znacka>
+        <rdfs:label xml:lang="sk">Dreamix - Lesná zmes (Berry Mix)</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Dreamix_SALT_Americky_tabak_10mg -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Dreamix_SALT_Americky_tabak_10mg">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Nic_salt"/>
+        <forma_nikotinu>nikotinova_sol</forma_nikotinu>
+        <koncentracia_nikotinu_mg_ml rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</koncentracia_nikotinu_mg_ml>
+        <nazov_produktu>Dreamix SALT Americký tabak (American Dream&apos;S), 10 mg/ml</nazov_produktu>
+        <odkaz_na_produkt>https://www.vaprio.sk/produkt-dreamix-salt-americky-tabak-american-dream-s-sk.html</odkaz_na_produkt>
+        <podiel_pg_percent rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</podiel_pg_percent>
+        <podiel_vg_percent rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</podiel_vg_percent>
+        <znacka>Dreamix</znacka>
+        <rdfs:label xml:lang="sk">Dreamix SALT Americký tabak (American Dream&apos;S), 10 mg/ml</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Eleaf_MELO_X_tank -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Eleaf_MELO_X_tank">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Tanky"/>
+        <nazov_produktu>Eleaf MELO X Tank</nazov_produktu>
+        <znacka>Eleaf</znacka>
+        <rdfs:label xml:lang="sk">Eleaf MELO X Tank</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Elf_Bar_1000_Strawberry_Ice -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Elf_Bar_1000_Strawberry_Ice">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Jednorazove"/>
+        <obsahuje_napln rdf:resource="https://example.org/ontologia-vaprio#Napln_v_Elf_Bar_1000_Strawberry_Ice"/>
+        <pouziva_napln rdf:resource="https://example.org/ontologia-vaprio#Napln_v_Elf_Bar_1000_Strawberry_Ice"/>
+        <je_doplnitelna rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</je_doplnitelna>
+        <je_opakovane_pouzitelna rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</je_opakovane_pouzitelna>
+        <je_predplneny rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</je_predplneny>
+        <nazov_produktu>Elf Bar 1000 elektronická cigareta - Chladivá jahoda (Strawberry Ice) 20mg</nazov_produktu>
+        <znacka>Elfbar</znacka>
+        <rdfs:label xml:lang="sk">Elf Bar 1000 elektronická cigareta - Chladivá jahoda (Strawberry Ice) 20mg</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Flavourit_Aroma_Lesna_zmes -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Flavourit_Aroma_Lesna_zmes">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Prichute"/>
+        <nazov_produktu>Flavourit Aroma - Lesná zmes (Juicy Berries)</nazov_produktu>
+        <znacka>Flavourit</znacka>
+        <rdfs:label xml:lang="sk">Flavourit Aroma - Lesná zmes (Juicy Berries)</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Flavourit_Flasticka_250ml -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Flavourit_Flasticka_250ml">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Flasticky"/>
+        <nazov_produktu>Prázdna fľaštička Flavourit s twist uzáverom a ryskou - 250ml</nazov_produktu>
+        <znacka>Flavourit</znacka>
+        <rdfs:label xml:lang="sk">Prázdna fľaštička Flavourit s twist uzáverom a ryskou - 250ml</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Kickit_Kumquats_SnV -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Kickit_Kumquats_SnV">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Shake_and_Vape"/>
+        <nazov_produktu>Kickit Kumkváty (Kumquats) - Shake and Vape</nazov_produktu>
+        <znacka>KickIt</znacka>
+        <rdfs:label xml:lang="sk">Kickit Kumkváty (Kumquats) - Shake and Vape</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Lost_Vape_Centaurus_BT200_sada -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Lost_Vape_Centaurus_BT200_sada">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Nastavitelne_rezimy"/>
+        <ma_nastavitelne_rezimy rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ma_nastavitelne_rezimy>
+        <nazov_produktu>Lost Vape Centaurus BT 200 Box Mód + Sub Ohm Tank V2</nazov_produktu>
+        <znacka>Lost Vape</znacka>
+        <rdfs:label xml:lang="sk">Lost Vape Centaurus BT 200 Box Mód + Sub Ohm Tank V2</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Napln_v_Elf_Bar_1000_Strawberry_Ice -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Napln_v_Elf_Bar_1000_Strawberry_Ice">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Nic_salt"/>
+        <forma_nikotinu>nikotinova_sol</forma_nikotinu>
+        <koncentracia_nikotinu_mg_ml rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</koncentracia_nikotinu_mg_ml>
+        <nazov_produktu>Vnútorná náplň Elf Bar 1000 Strawberry Ice (modelová súčasť produktu)</nazov_produktu>
+        <znacka>Elfbar</znacka>
+        <rdfs:comment xml:lang="sk">Interná náplň existujúcej jednorazovej cigarety, nie samostatne predávaná položka. Koncentrácia nikotínu je údaj tekutiny.</rdfs:comment>
+        <rdfs:label xml:lang="sk">Vnútorná náplň Elf Bar 1000 Strawberry Ice (modelová súčasť produktu)</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/produkt-elf-bar-1000-elektronicka-cigareta-chladiva-jahoda-strawberry-ice-20mg.html"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Napln_v_X4_Bar_Pink_Lemonade -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Napln_v_X4_Bar_Pink_Lemonade">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Naplne"/>
+        <nazov_produktu>Vnútorná náplň X4 Bar Pink Lemonade (modelová súčasť produktu)</nazov_produktu>
+        <znacka>X4</znacka>
+        <rdfs:comment xml:lang="sk">Modelová vnútorná náplň, nie samostatný produkt. Koncentrácia nikotínu tu nie je tvrdená.</rdfs:comment>
+        <rdfs:label xml:lang="sk">Vnútorná náplň X4 Bar Pink Lemonade (modelová súčasť produktu)</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#OXVA_Xlim_CL_nahradny_pod -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#OXVA_Xlim_CL_nahradny_pod">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Nahradne_pody"/>
+        <nazov_produktu>OXVA Xlim CL - náhradný Pod / cartridge</nazov_produktu>
+        <znacka>OXVA</znacka>
+        <rdfs:label xml:lang="sk">OXVA Xlim CL - náhradný Pod / cartridge</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Smoant_Pasito_RBA -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Smoant_Pasito_RBA">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Zhaviace_hlavy"/>
+        <nazov_produktu>Smoant Pasito RBA hlava</nazov_produktu>
+        <znacka>Smoant</znacka>
+        <rdfs:label xml:lang="sk">Smoant Pasito RBA hlava</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Uwell_Caliburn_G4_Classic -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Uwell_Caliburn_G4_Classic">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Zakladne"/>
+        <je_opakovane_pouzitelna rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</je_opakovane_pouzitelna>
+        <nazov_produktu>Uwell Caliburn G4 Classic Pod systém sada</nazov_produktu>
+        <znacka>Uwell</znacka>
+        <rdfs:label xml:lang="sk">Uwell Caliburn G4 Classic Pod systém sada</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#VOOPOO_Drag6_Uforce_sada -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#VOOPOO_Drag6_Uforce_sada">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Nastavitelne_rezimy"/>
+        <obsahuje_mod rdf:resource="https://example.org/ontologia-vaprio#VOOPOO_Drag_6_Box_Mod"/>
+        <obsahuje_tank rdf:resource="https://example.org/ontologia-vaprio#VOOPOO_Uforce_X_Tank_z_kompletu"/>
+        <ma_nastavitelne_rezimy rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ma_nastavitelne_rezimy>
+        <nazov_produktu>VOOPOO Drag 6 + Uforce - X Tank sada</nazov_produktu>
+        <znacka>VOOPOO</znacka>
+        <rdfs:label xml:lang="sk">VOOPOO Drag 6 + Uforce - X Tank sada</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#VOOPOO_Drag_6_Box_Mod -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#VOOPOO_Drag_6_Box_Mod">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Mody"/>
+        <ma_kompatibilny_tank rdf:resource="https://example.org/ontologia-vaprio#VOOPOO_Uforce_X_Tank_z_kompletu"/>
+        <nazov_produktu>VOOPOO Drag 6 Box Mód</nazov_produktu>
+        <znacka>VOOPOO</znacka>
+        <rdfs:label xml:lang="sk">VOOPOO Drag 6 Box Mód</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#VOOPOO_Uforce_X_Tank_z_kompletu -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#VOOPOO_Uforce_X_Tank_z_kompletu">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Tanky"/>
+        <ma_kompatibilny_mod rdf:resource="https://example.org/ontologia-vaprio#VOOPOO_Drag_6_Box_Mod"/>
+        <patri_do_kompletu rdf:resource="https://example.org/ontologia-vaprio#VOOPOO_Drag6_Uforce_sada"/>
+        <nazov_produktu>VOOPOO Uforce-X tank z kompletu Drag 6</nazov_produktu>
+        <znacka>VOOPOO</znacka>
+        <rdfs:comment xml:lang="sk">Tank v sade VOOPOO Drag 6 + Uforce-X; zachytenie obsahu sady podľa produktového názvu v katalógu.</rdfs:comment>
+        <rdfs:label xml:lang="sk">VOOPOO Uforce-X tank z kompletu Drag 6</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#VapeGear_Flow_Pod -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#VapeGear_Flow_Pod">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Jednoduche_ovladanie"/>
+        <ma_kompatibilny_pod rdf:resource="https://example.org/ontologia-vaprio#VapeGear_Flow_nahradny_pod_06"/>
+        <obsahuje_vymenitelny_pod rdf:resource="https://example.org/ontologia-vaprio#VapeGear_Flow_nahradny_pod_06"/>
+        <je_opakovane_pouzitelna rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</je_opakovane_pouzitelna>
+        <nazov_produktu>VapeGear Flow Pod sada</nazov_produktu>
+        <znacka>VapeGear</znacka>
+        <rdfs:label xml:lang="sk">VapeGear Flow Pod sada</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#VapeGear_Flow_nahradny_pod_06 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#VapeGear_Flow_nahradny_pod_06">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Nahradne_pody"/>
+        <pasuje_do_zariadenia rdf:resource="https://example.org/ontologia-vaprio#VapeGear_Flow_Pod"/>
+        <je_predplneny rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</je_predplneny>
+        <kompatibilita_potvrdena rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</kompatibilita_potvrdena>
+        <nazov_produktu>VapeGear Flow – náhradný pod / cartridge 0,6 Ω</nazov_produktu>
+        <odkaz_na_produkt>https://www.vaprio.sk/produkt-vapegear-flow-nahradny-pod-cartridge.html</odkaz_na_produkt>
+        <odpor_podu_ohm rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.6</odpor_podu_ohm>
+        <znacka>VapeGear</znacka>
+        <rdfs:comment xml:lang="sk">Pod určený pre VapeGear Flow; objem 2 ml, odpor 0,6 Ω. Zhodu potvrdzuje popis na Vaprio.sk.</rdfs:comment>
+        <rdfs:label xml:lang="sk">VapeGear Flow – náhradný pod / cartridge 0,6 Ω</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://www.vaprio.sk/produkt-vapegear-flow-nahradny-pod-cartridge.html"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#VapeGear_Vector_sada -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#VapeGear_Vector_sada">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Zakladne"/>
+        <je_opakovane_pouzitelna rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</je_opakovane_pouzitelna>
+        <nazov_produktu>VapeGear Vector sada</nazov_produktu>
+        <znacka>VapeGear</znacka>
+        <rdfs:label xml:lang="sk">VapeGear Vector sada</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Vapergy_Level_18650 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Vapergy_Level_18650">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Clanky"/>
+        <kapacita_clanku_mah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3500</kapacita_clanku_mah>
+        <nazov_produktu>Vapergy Level batéria 18650, 3500mAh, 20A</nazov_produktu>
+        <znacka>Vapergy</znacka>
+        <rdfs:label xml:lang="sk">Vapergy Level batéria 18650, 3500mAh, 20A</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#Vaprio_Jet_Pod_sada -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#Vaprio_Jet_Pod_sada">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Jednoduche_ovladanie"/>
+        <je_opakovane_pouzitelna rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</je_opakovane_pouzitelna>
+        <nazov_produktu>Vaprio Jet Pod sada</nazov_produktu>
+        <znacka>Vaprio</znacka>
+        <rdfs:label xml:lang="sk">Vaprio Jet Pod sada</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#X4_Bar_Juice_Japanese_Tea -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#X4_Bar_Juice_Japanese_Tea">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Nic_salt"/>
+        <nazov_produktu>X4 Bar Juice - Japonský čaj (Japanese Tea)</nazov_produktu>
+        <znacka>X4</znacka>
+        <rdfs:label xml:lang="sk">X4 Bar Juice - Japonský čaj (Japanese Tea)</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-vaprio#X4_Bar_Pink_Lemonade -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-vaprio#X4_Bar_Pink_Lemonade">
+        <rdf:type rdf:resource="https://example.org/ontologia-vaprio#Jednorazove"/>
+        <obsahuje_napln rdf:resource="https://example.org/ontologia-vaprio#Napln_v_X4_Bar_Pink_Lemonade"/>
+        <pouziva_napln rdf:resource="https://example.org/ontologia-vaprio#Napln_v_X4_Bar_Pink_Lemonade"/>
+        <je_doplnitelna rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</je_doplnitelna>
+        <je_opakovane_pouzitelna rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</je_opakovane_pouzitelna>
+        <je_predplneny rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</je_predplneny>
+        <nazov_produktu>X4 Bar Ružová limonáda (Pink Lemonade) jednorazová e-cigareta</nazov_produktu>
+        <znacka>X4</znacka>
+        <rdfs:label xml:lang="sk">X4 Bar Ružová limonáda (Pink Lemonade) jednorazová e-cigareta</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Bazy"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Flasticky"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Nikotinove_boostery"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Prichute"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Salt_boostery"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Shake_and_Vape"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Bez_nikotinu"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Nic_salt"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Nikotinove"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Clanky"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Nabijacky"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Powerbanky"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#USB_kable_a_adaptery"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Droty"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Ohmmetre"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Predmotane_spiralky"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Vaty"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Kruzky_a_snurky"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Naustky"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Podlozky_a_stojanceky"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Puzdra"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Nahradne_pody"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Nahradne_sklenene_tela"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Predplnene_pody"/>
+            <rdf:Description rdf:about="https://example.org/ontologia-vaprio#Zhaviace_hlavy"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

@@ -1,0 +1,17 @@
+.venv/
+.runtime/
+.index/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.start-*.lock
+.env
+.env.*
+.streamlit/secrets.toml
+.vscode/
+.idea/
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
